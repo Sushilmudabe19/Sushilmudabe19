@@ -8,7 +8,7 @@
 ---
 
 ## 🚀 About Me  
-I'm a **Team Leader** with **8 years of experience in IT operations and support**, specializing in:  
+I'm a **Team Leader** with **8 years of experience in IT operations and support**, specializing in: 
 - Managing teams & 24x7 operations  
 - Implementing monitoring solutions  
 - Optimizing infrastructure & cloud adoption  
